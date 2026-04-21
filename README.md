@@ -1,0 +1,2 @@
+# BloodBound
+a minecraft server
